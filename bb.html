@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Esmeralda</title>
+
+<style>
+
+body{
+margin:0;
+padding:0;
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#ff758c,#ff7eb3);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+overflow:hidden;
+color:white;
+}
+
+.contenedor{
+background: rgba(0,0,0,0.35);
+padding:40px;
+border-radius:20px;
+max-width:600px;
+}
+
+h1{
+font-size:38px;
+margin-bottom:20px;
+}
+
+img{
+width:200px;
+height:200px;
+object-fit:cover;
+border-radius:50%;
+border:5px solid white;
+margin-bottom:20px;
+box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+.poema{
+font-size:19px;
+line-height:1.6;
+}
+
+.corazon{
+position:absolute;
+color:white;
+animation: caer linear infinite;
+}
+
+@keyframes caer{
+0%{
+transform: translateY(-100px);
+opacity:1;
+}
+100%{
+transform: translateY(100vh);
+opacity:0;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>🌹 Feliz Día de la Mujer Esmeralda 🌹</h1>
+
+<img src="esmeralda.jpg" alt="Esmeralda">
+
+<div class="poema">
+
+Hoy celebro a una mujer especial,<br>
+una mujer llamada Esmeralda.<br><br>
+
+Tranquila como la calma del mar,<br>
+bella como un atardecer.<br>
+Pero lo más bonito de ti<br>
+es lo humilde que es tu corazón.<br><br>
+
+Tu forma sencilla de ser<br>
+te hace diferente a las demás.<br>
+Porque la verdadera belleza<br>
+no solo se ve… también se siente.<br><br>
+
+Y tú, Esmeralda,<br>
+tienes esa belleza<br>
+que nace desde el alma.
+
+</div>
+
+</div>
+
+<script>
+
+function crearCorazon(){
+const corazon = document.createElement("div");
+corazon.classList.add("corazon");
+corazon.innerHTML="❤";
+corazon.style.left=Math.random()*100+"vw";
+corazon.style.fontSize=(Math.random()*20+15)+"px";
+corazon.style.animationDuration=(Math.random()*3+3)+"s";
+document.body.appendChild(corazon);
+
+setTimeout(()=>{
+corazon.remove();
+},6000);
+}
+
+setInterval(crearCorazon,300);
+
+</script>
+
+</body>
+</html>
